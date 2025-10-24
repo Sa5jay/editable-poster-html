@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn {
+    @apply px-3 py-1.5 bg-gray-100 border border-gray-300 rounded-md text-sm font-medium hover:bg-gray-200 text-gray-900;
+  }
+  .btn-primary {
+    @apply px-3 py-1.5 bg-blue-600 border border-blue-600 text-white rounded-md text-sm font-medium hover:bg-blue-700;
+  }
+  .btn-danger {
+    @apply px-3 py-1.5 bg-red-500 border border-red-500 text-white rounded-md text-sm font-medium hover:bg-red-600 disabled:bg-gray-300 disabled:cursor-not-allowed;
+  }
+  input[type='text'],
+  input[type='url'],
+  input[type='number'],
+  textarea {
+    @apply w-full border border-gray-300 rounded-md px-2 py-1 text-sm;
+  }
+  label {
+    @apply block text-xs font-medium text-gray-600 mb-1;
+  }
+}
